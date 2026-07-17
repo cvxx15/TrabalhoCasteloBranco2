@@ -1,0 +1,6 @@
+{
+  "name": "Castelo Branco Advocacia",
+  "description": "Redesign moderno da identidade visual e interface jurídica de Castelo Branco Sociedade Individual de Advocacia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
